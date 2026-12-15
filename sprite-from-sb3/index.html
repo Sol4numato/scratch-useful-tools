@@ -2,7 +2,12 @@
 <html>
   <head>
     <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <style>
+      label{
+        cursor: pointer;
+        display: inline-block;
+      }
+    </style>
     <title>sb3ファイルからスプライトを抽出 - Scratcher向けの便利ツール</title>
     <script src="../lib/jszip.min.js"></script>
     <link rel="stylesheet" href="style.css">
@@ -15,7 +20,6 @@
     <input type="file" id="sb3Input" accept=".sb3" /><br>
     <div id="spriteSelector"></div>
     <button id="submit" style="display: none;">決定</button>
-    <button id="download" style="display: none;">ダウンロード</button>
     <a href="../">トップページに戻る</a>
     <script type="module" src="main.js"></script>
   </body>
